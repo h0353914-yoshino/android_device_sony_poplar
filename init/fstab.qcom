@@ -20,7 +20,7 @@ tmpfs                                                        /metadata          
 /dev/block/bootdevice/by-name/modemst2                       /boot/modem_fs2           emmc    n/a                                                                                                  n/a
 
 # Removeable
-/devices/soc/c0a4900.sdhci/mmc_host*                         /storage/sdcard1          vfat    nosuid,nodev                                                                                         wait,voldmanaged=sdcard1:auto
+/devices/soc/c0a4900.sdhci/mmc_host*                         /storage/sdcard1          vfat    nosuid,nodev                                                                                         voldmanaged=sdcard1:auto,encryptable=userdata
 /devices/soc/a800000.ssusb/a800000.dwc3/xhci-hcd.*.auto/usb* auto                      auto    defaults                                                                                             voldmanaged=usb:auto
 
 # zRAM
