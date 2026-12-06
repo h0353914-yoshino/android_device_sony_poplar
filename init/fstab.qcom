@@ -21,7 +21,7 @@ tmpfs                                                        /metadata          
 
 # Removeable
 /devices/soc/c0a4900.sdhci/mmc_host*                         /storage/sdcard1          vfat    nosuid,nodev                                                                                         wait,voldmanaged=sdcard1:auto
-/devices/soc/a800000.ssusb/a800000.dwc3/xhci-hcd.0.auto/usb* auto                      auto    defaults                                                                                             voldmanaged=usb:auto
+/devices/soc/a800000.ssusb/a800000.dwc3/xhci-hcd.*.auto/usb* auto                      auto    defaults                                                                                             voldmanaged=usb:auto
 
 # zRAM
 /dev/block/zram0                                             none                      swap    defaults                                                                                             zramsize=50%
