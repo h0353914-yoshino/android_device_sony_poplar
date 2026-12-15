@@ -2669,6 +2669,11 @@
         <path name="dmic1-adj-gain" />
     </path>
 
+    <!-- VOICE_RECOGNITION（Google 語音輸入、Gemini）單麥克風錄音用 -->
+    <path name="voice-rec-mic">
+        <path name="handset-mic" />
+    </path>
+
     <path name="handset-mic-db">
         <path name="adc6" />
     </path>
