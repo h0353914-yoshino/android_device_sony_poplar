@@ -33,6 +33,16 @@ PRODUCT_PACKAGES += \
     fstab.qcom \
     fstab.qcom.ramdisk
 
+# FeliCa 營運商設定
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/felica/docomo/common.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/felica/docomo/common.cfg \
+    $(LOCAL_PATH)/configs/felica/docomo/mfm.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/felica/docomo/mfm.cfg \
+    $(LOCAL_PATH)/configs/felica/docomo/mfs.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/felica/docomo/mfs.cfg
+
+FELICA_CFG_VARIANTS := softbank kddi
+PRODUCT_COPY_FILES += $(foreach v,$(FELICA_CFG_VARIANTS),$(foreach f,common.cfg mfm.cfg mfs.cfg,\
+    $(LOCAL_PATH)/configs/felica/$(v)/$(f):$(TARGET_COPY_OUT_VENDOR)/etc/felica/$(v)/$(f)))
+
 # Soong
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
