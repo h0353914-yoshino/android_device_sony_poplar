@@ -100,6 +100,9 @@ system/somc/touch/images/big_touch.png:vendor/etc/touch/images/big_touch.png
 system/somc/touch/images/splash.png:vendor/etc/touch/images/splash.png
 vendor/usr/idc/clearpad.idc
 
+# NFC - from SO-01K - 47.2.B.5.38
+vendor/etc/nfc_settings.conf
+
 # Sensors
 vendor/etc/sensors/sensor_def_somc_product.conf
 
