@@ -49,3 +49,7 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # Inherit vendor makefiles
 $(call inherit-product, vendor/sony/poplar/poplar-vendor.mk)
+
+# Fingerprint
+PRODUCT_VENDOR_PROPERTIES += \
+    ro.vendor.fingerprint.sensor_y=728
