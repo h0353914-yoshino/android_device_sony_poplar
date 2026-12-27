@@ -15,7 +15,6 @@ from extract_utils.main import (
 
 namespace_imports = [
     'device/sony/yoshino-common',
-    'hardware/qcom-caf/msm8998',
     'vendor/sony/yoshino-common',
 ]
 
