@@ -27,6 +27,9 @@ blob_fixups: blob_fixups_user_type = {
         ),
     'vendor/usr/idc/clearpad.idc': blob_fixup()
         .regex_replace('/system/somc', '/vendor/etc'),
+    'vendor/etc/thermal-engine.conf': blob_fixup()
+        .regex_replace('\\bcluster0\\b', 'cpu0')
+        .regex_replace('\\bcluster1\\b', 'cpu4'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
