@@ -2,6 +2,8 @@
 ## are from G8342 (Customized VN - 47.2.A.11.228).
 
 # Audio
+vendor/etc/acdbdata/Sony/Sony_yoshino_Handset_cal.acdb
+vendor/etc/acdbdata/Sony/Sony_yoshino_Speaker_cal.acdb
 vendor/etc/audio_policy_volumes.xml
 
 # Camera
